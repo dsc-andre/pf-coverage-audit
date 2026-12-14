@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "pf-coverage-audit: code and per-repetition results for 'Are surrogate-based intervals for the probability of failure trustworthy? A controlled coverage audit'"
+abstract: "Code and per-repetition results for a controlled audit of the empirical coverage of surrogate-based intervals for the probability of failure (AK-MCS posterior interval, percentile and BCa bootstrap intervals of a support-vector surrogate, and a split-conformal bracket), on five analytical limit states and a finite-element truss fatigue problem."
+authors:
+  - given-names: "André Luiz Tod Emidio"
+    family-names: "de Abreu"
+    email: "ametodosest@gmail.com"
+    orcid: "https://orcid.org/0000-0002-9034-3810"
+    affiliation: "FAE Centro Universitário; Intertechne Consultores"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/dsc-andre/pf-coverage-audit"
+keywords:
+  - structural reliability
+  - surrogate models
+  - uncertainty quantification
+  - coverage
+  - conformal prediction
